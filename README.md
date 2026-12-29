@@ -1,5 +1,7 @@
 # Energy and cost of language model selection
 
+**Authors:** Chinnapong Angsuchotmetee & Chinnapong Rakmai
+
 Code and data for two linked experiments on the cost of choosing a larger language model.
 
 | Folder | Content |

@@ -14,6 +14,7 @@ Linux with an Intel CPU that exposes RAPL, an NVIDIA GPU, `perf`, `nvidia-smi`, 
 ## Run an experiment
 
 ```sh
+cd energy_measurement
 pip install -r requirements.txt
 ollama pull qwen3.5:2b-bf16
 python scripts/check_environment.py

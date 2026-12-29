@@ -43,7 +43,7 @@ body=[row('Max only',zero,'--'),row('35B-A3B only',e['always_small'],'--'),r'\mi
 for k,name in [('bert','BERT'),('source','Benchmark'),('surface','Text counts'),('tfidf','TF--IDF')]:
     body.append(row(name,e[k]['delta_0.02'],f"{e[k]['auc']:.2f}"))
 body+=[r'\midrule',row('Ideal',e['ideal'],'1.00')]
-write('routing',r'Routing between 35B-A3B and Max on 2,919 questions with a target loss of 2 points. Sent is the share of questions sent to 35B-A3B. Loss is in percentage points relative to Max. The last column gives the extra charge per additional correct answer relative to 35B-A3B. Ideal sends every question that 35B-A3B answers correctly to it.',
+write('routing',r'Routing between 35B-A3B and Max on 2,919 questions with a target loss of 2 points. Sent is the share of questions sent to 35B-A3B. Loss is in percentage points relative to Max. The last column gives the extra charge per additional correct answer relative to 35B-A3B. Ideal sends every question that 35B-A3B answers correctly to it. The cost of the classifier is not included.',
       'lrrrrrr',r'Selector & AUC & Sent (\%) & Acc. (\%) & Loss & Saving (\%) & Cost/gain',body,wide=False)
 # Share of each benchmark among the questions with the highest BERT scores, at the BERT share above.
 scores=[json.loads(x) for x in (R/'data'/'routing_scores.jsonl').open()]
