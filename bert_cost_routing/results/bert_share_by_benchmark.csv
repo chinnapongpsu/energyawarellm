@@ -1,0 +1,5 @@
+benchmark,questions,share_sent_pct,auc_within
+gsm8k,750,99.2,0.493
+math5,669,90.6,0.645
+mmlu,750,29.6,0.535
+mmlu_pro,750,5.3,0.525

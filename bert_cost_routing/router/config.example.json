@@ -1,0 +1,11 @@
+{
+  "_comment": "Copy to config.json and edit. Tiers are ordered from smallest to largest. Any OpenAI-compatible /v1/chat/completions endpoint works (institutional gateway, vLLM, Ollama at http://host:11434/v1). The API key is read from the environment variable named in api_key_env and is never written to disk. energy_j is the measured mean energy per request of that model on the target hardware (here: CPU plus GPU, GSM8K, RTX 5060 Ti, from data/measurements.csv).",
+  "router_energy_j": 0.0,
+  "tiers": [
+    {"name": "0.8B", "base_url": "http://127.0.0.1:11434/v1", "model": "CHANGE-ME-small",  "api_key_env": "LLM_API_KEY", "energy_j": 341.7},
+    {"name": "2B",   "base_url": "http://127.0.0.1:11434/v1", "model": "CHANGE-ME-medium", "api_key_env": "LLM_API_KEY", "energy_j": 600.3},
+    {"name": "4B",   "base_url": "http://127.0.0.1:11434/v1", "model": "CHANGE-ME-large",  "api_key_env": "LLM_API_KEY", "energy_j": 1146.7},
+    {"name": "9B",   "base_url": "http://127.0.0.1:11434/v1", "model": "CHANGE-ME-xlarge", "api_key_env": "LLM_API_KEY", "energy_j": 4836.3}
+  ],
+  "generation": {"temperature": 0, "seed": 42, "max_tokens": 512}
+}

@@ -1,0 +1,19 @@
+experiment_id: rtx5060ti_qwen35_08b_profile_20261030
+model: qwen3.5:0.8b-bf16
+ollama_url: http://127.0.0.1:11434
+temperature: 0
+think: false
+num_ctx: 4096
+num_predict: 512
+keep_alive: -1
+concurrent_requests: 1
+repetitions: 3
+seed: 42
+timeout_s: 180
+measurement:
+  mode: active_hardware_window
+  active_hardware_window: true
+  gpu_interval_ms: 100
+  components: []
+  interval_ms: 100
+  note: "CPU is system package/core RAPL; GPU is whole-device nvidia-smi; RAM is null because no DRAM RAPL event is exposed."

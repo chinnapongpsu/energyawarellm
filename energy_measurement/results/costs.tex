@@ -1,0 +1,17 @@
+\begin{table*}[tbp]
+\caption{Fixed model choices on the same 100 GSM8K questions. Time, output tokens and energy are means per request. Energy per correct answer includes all attempts. Wrong gives the percentage of total CPU and GPU energy spent on incorrect answers. The last column uses the mean plug power of a complete run.}\label{tab:costs}
+\centering
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrrrrr@{}}
+\toprule
+Card & Model & Correct & Time (s) & Tokens & CPU + GPU (J) & kJ/correct & Wrong (\%) & Wall est. (J)\\
+\midrule
+RTX 3050 & 0.8B & 44 & 4.23 & 347.2 & 406.6 & 0.924 & 61.8 & 583.5\\
+RTX 3050 & 2B & 71 & 7.98 & 319.1 & 754.7 & 1.063 & 37.3 & 1,212.9\\
+RTX 3050 & 4B & 87 & 33.09 & 289.0 & 4,091.0 & 4.702 & 20.6 & 6,485.3\\
+RTX 5060 Ti & 0.8B & 47 & 2.23 & 351.4 & 341.7 & 0.727 & 58.5 & 397.1\\
+RTX 5060 Ti & 2B & 70 & 3.72 & 319.6 & 600.3 & 0.858 & 38.6 & 740.7\\
+RTX 5060 Ti & 4B & 86 & 6.75 & 287.9 & 1,146.7 & 1.333 & 22.5 & 1,452.2\\
+RTX 5060 Ti & 9B & 91 & 35.90 & 310.4 & 4,836.3 & 5.315 & 13.9 & 8,041.0\\
+\bottomrule
+\end{tabular*}
+\end{table*}

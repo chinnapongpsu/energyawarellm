@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.env
+config.json
+config_*.json
+/energy_measurement/results/raw/
+/energy_measurement/results/evaluations/
+/energy_measurement/results/energy/
+/energy_measurement/data/manifests/
+/bert_cost_routing/router/data/
+/bert_cost_routing/router/runs/

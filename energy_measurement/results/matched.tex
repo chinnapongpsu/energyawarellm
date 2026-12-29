@@ -1,0 +1,15 @@
+\begin{table}[tbp]
+\caption{Paired GSM8K outcomes for adjacent model sizes. The four counts cover all 100 questions. L and S denote questions that only the larger or only the smaller model solved. Saving is the energy saved by the smaller model on the questions both models solved, with its 95\% interval.}\label{tab:matched}
+\centering\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+Card & Step & Both & L & S & None & Saving (\%) & Interval\\
+\midrule
+3050 & 0.8B $\to$ 2B & 37 & 34 & 7 & 22 & 44.2 & 38.6 to 49.1\\
+3050 & 2B $\to$ 4B & 66 & 21 & 5 & 8 & 81.5 & 80.7 to 82.4\\
+5060 Ti & 0.8B $\to$ 2B & 39 & 31 & 8 & 22 & 40.3 & 34.1 to 45.9\\
+5060 Ti & 2B $\to$ 4B & 65 & 21 & 5 & 9 & 47.7 & 45.0 to 50.3\\
+5060 Ti & 4B $\to$ 9B & 83 & 8 & 3 & 6 & 76.9 & 76.0 to 77.8\\
+\bottomrule
+\end{tabular*}
+\end{table}

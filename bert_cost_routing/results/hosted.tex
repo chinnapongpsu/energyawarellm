@@ -1,0 +1,16 @@
+\begin{table*}[tbp]
+\caption{Hosted model choices. S and L denote 35B-A3B and Max. Charges use the units returned by the API. Saving uses L as the reference. Shared gives the percentage of the extra charge spent on questions both models answered correctly. The last column divides the extra charge by the net gain in correct answers.}\label{tab:hosted}
+\centering
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrrrr@{}}
+\toprule
+Task & Items & S correct & L correct & Gain & 95\% interval & S cost & L cost & Saving (\%) & Shared (\%) & Cost/gain\\
+\midrule
+GSM8K & 750 & 729 & 739 & 10 & 4 to 17 & 0.0348 & 0.5216 & 93.3 & 95.8 & 0.04868\\
+MATH & 669 & 627 & 659 & 32 & 20 to 45 & 0.1546 & 1.8726 & 91.7 & 80.4 & 0.05369\\
+MMLU & 750 & 576 & 705 & 129 & 108 to 151 & 0.0495 & 0.7149 & 93.1 & 60.6 & 0.00516\\
+MMLU-Pro & 750 & 417 & 650 & 233 & 207 to 260 & 0.1119 & 1.4966 & 92.5 & 31.3 & 0.00594\\
+\midrule
+All & 2,919 & 2,349 & 2,753 & 404 & 368 to 441 & 0.3508 & 4.6056 & 92.4 & 63.1 & 0.01053\\
+\bottomrule
+\end{tabular*}
+\end{table*}

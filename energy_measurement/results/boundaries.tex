@@ -1,0 +1,15 @@
+\begin{table}[tbp]
+\caption{Energy per GSM8K request of the larger model divided by that of the smaller model. Combined includes the CPU package and the GPU board. Wall is an estimate from the mean plug power.}\label{tab:boundaries}
+\centering\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+Card & Step & GPU & Combined & Wall\\
+\midrule
+RTX 3050 & 0.8B $\to$ 2B & 2.02 & 1.86 & 2.08\\
+RTX 3050 & 2B $\to$ 4B & 1.77 & 5.42 & 5.35\\
+RTX 5060 Ti & 0.8B $\to$ 2B & 1.79 & 1.76 & 1.87\\
+RTX 5060 Ti & 2B $\to$ 4B & 1.93 & 1.91 & 1.96\\
+RTX 5060 Ti & 4B $\to$ 9B & 2.35 & 4.22 & 5.54\\
+\bottomrule
+\end{tabular*}
+\end{table}

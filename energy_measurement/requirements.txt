@@ -1,0 +1,6 @@
+datasets>=3.0
+PyYAML>=6.0
+requests>=2.31
+numpy
+matplotlib>=3.7
+pytest>=8.0
